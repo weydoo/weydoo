@@ -1,12 +1,24 @@
 <div align="center">
 
 <img src="./banner.png" alt="Vedang Goyal" width="100%">
-Master of Data Science | The University of Sydney  
+
+<br><br>
+
+<b>Master of Data Science · The University of Sydney</b>
+<br>
 Sydney, Australia
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vedang-goyal/)
-[![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedanggoyal36@gmail.com)
-[![Projects](https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/weydoo?tab=repositories)
+<br>
+
+<a href="https://www.linkedin.com/in/vedang-goyal/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+<a href="mailto:vedanggoyal36@gmail.com">
+  <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+<a href="https://github.com/weydoo?tab=repositories">
+  <img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
 </div>
 
