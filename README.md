@@ -1,9 +1,6 @@
 <div align="center">
 
-# Vedang Goyal
-
-### Data Science · Machine Learning · Artificial Intelligence
-
+<img src="./banner.png" alt="Vedang Goyal" width="100%">
 Master of Data Science | The University of Sydney  
 Sydney, Australia
 
