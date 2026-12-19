@@ -65,22 +65,37 @@ My projects span clinical risk prediction, robust machine learning, computer vis
 
 ## Technical Expertise
 
-#### Languages
-[![Languages](https://skillicons.dev/icons?i=python,r,postgres,mysql)](https://skillicons.dev)
+### Programming & Query Languages
 
-#### Machine Learning & Artificial Intelligence
-[![ML](https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=python,r,java,postgres,mysql&theme=dark" />
 
-#### Development & Tools
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode)](https://skillicons.dev)
+### Machine Learning & Deep Learning
 
-## Areas of Interest
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
 
-- Machine Learning & Deep Learning
-- Large Language Models & Trustworthy AI
-- Computer Vision & Image Processing
-- Data Engineering & Distributed Computing
-- Predictive Analytics & Business Intelligence
+### Data Science & Analytics
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+
+### Data Engineering & Databases
+
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-FF6F00?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-008BB9?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Development & Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker&theme=dark" />
+
+<br>
 
 ---
 
