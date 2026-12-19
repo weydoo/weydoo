@@ -32,6 +32,37 @@ My research at the University's Centre of AI Trust and Governance explored the r
 
 My projects span clinical risk prediction, robust machine learning, computer vision, distributed data processing and geospatial analytics.
 
+## Featured Projects
+
+<img src="./featured-projects.png" width="100%" alt="Featured Data Science and Machine Learning Projects">
+
+| Project | Domain |
+|:---|:---|
+| [01 · Leukaemia Risk Prediction](https://github.com/weydoo/leukaemia-risk-prediction) | Healthcare Machine Learning |
+| [02 · Learning with Label Noise](https://github.com/weydoo/learning-with-label-noise) | Robust Machine Learning |
+| [03 · CNN Image Classification](https://github.com/weydoo/cnn-image-classification) | Deep Learning |
+| [04 · SQL & PySpark Optimisation](https://github.com/weydoo/sql-pyspark-optimisation) | Data Engineering |
+| [05 · Greater Sydney Analysis](https://github.com/weydoo/greater-sydney-analysis) | Geospatial Analytics |
+| [06 · Cancellation Forecasting](https://github.com/weydoo/cancellation-forecasting) | Predictive Analytics |
+
+<details>
+<summary><b>Explore Additional Projects</b></summary>
+
+<br>
+
+| Project | Domain |
+|:---|:---|
+| [Robust Face Reconstruction](https://github.com/weydoo/robust-face-reconstruction) | Matrix Factorisation |
+| [Air Quality Clustering](https://github.com/weydoo/air-quality-clustering) | Unsupervised Learning |
+| [SimpleDB](https://github.com/weydoo/simpledb-python) | Database Engineering |
+| [Motion Estimation](https://github.com/weydoo/motion-estimation) | Computer Vision |
+| [Visual Analytics](https://github.com/weydoo/visual-analytics) | Data Visualisation |
+| [Physics Simulation](https://github.com/weydoo/physics-simulation) | Computer Graphics |
+
+</details>
+
+<br>
+
 ## Technical Expertise
 
 #### Languages
