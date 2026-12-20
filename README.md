@@ -32,36 +32,36 @@ My research at the University's Centre of AI Trust and Governance explored the r
 
 My projects span clinical risk prediction, robust machine learning, computer vision, distributed data processing and geospatial analytics.
 
-## Featured Projects
-
-<img src="./featured-projects.png" width="100%" alt="Featured Data Science and Machine Learning Projects">
-
-| Project | Domain |
-|:---|:---|
-| [01 · Leukaemia Risk Prediction](https://github.com/weydoo/leukaemia-risk-prediction) | Healthcare Machine Learning |
-| [02 · Learning with Label Noise](https://github.com/weydoo/learning-with-label-noise) | Robust Machine Learning |
-| [03 · CNN Image Classification](https://github.com/weydoo/cnn-image-classification) | Deep Learning |
-| [04 · SQL & PySpark Optimisation](https://github.com/weydoo/sql-pyspark-optimisation) | Data Engineering |
-| [05 · Greater Sydney Analysis](https://github.com/weydoo/greater-sydney-analysis) | Geospatial Analytics |
-| [06 · Cancellation Forecasting](https://github.com/weydoo/cancellation-forecasting) | Predictive Analytics |
+## Featured projects
+<p align="center">
+<a href="https://github.com/weydoo/leukaemia-risk-prediction"><img width="49%" src="./covers/leukaemia-risk-prediction.png" alt="Leukaemia Risk Analysis" /></a>
+<a href="https://github.com/weydoo/learning-with-label-noise"><img width="49%" src="./covers/learning-with-label-noise.png" alt="Learning with Label Noise" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/weydoo/cnn-image-classification"><img width="49%" src="./covers/cnn-image-classification.png" alt="CNN Image Classification" /></a>
+<a href="https://github.com/weydoo/sql-pyspark-optimisation"><img width="49%" src="./covers/sql-pyspark-optimisation.png" alt="SQL & PySpark Optimisation" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/weydoo/greater-sydney-analysis"><img width="49%" src="./covers/greater-sydney-analysis.png" alt="Greater Sydney Analysis" /></a>
+<a href="https://github.com/weydoo/cancellation-forecasting"><img width="49%" src="./covers/cancellation-forecasting.png" alt="Hotel Booking Cancellations" /></a>
+</p>
 
 <details>
-<summary><b>Explore Additional Projects</b></summary>
+<summary>Six more projects</summary>
 
-<br>
-
-| Project | Domain |
-|:---|:---|
-| [Robust Face Reconstruction](https://github.com/weydoo/robust-face-reconstruction) | Matrix Factorisation |
-| [Air Quality Clustering](https://github.com/weydoo/air-quality-clustering) | Unsupervised Learning |
-| [SimpleDB](https://github.com/weydoo/simpledb-python) | Database Engineering |
-| [Motion Estimation](https://github.com/weydoo/motion-estimation) | Computer Vision |
-| [Visual Analytics](https://github.com/weydoo/visual-analytics) | Data Visualisation |
-| [Physics Simulation](https://github.com/weydoo/physics-simulation) | Computer Graphics |
-
+<p align="center">
+<a href="https://github.com/weydoo/robust-face-reconstruction"><img width="49%" src="./covers/robust-face-reconstruction.png" alt="Robust Face Reconstruction" /></a>
+<a href="https://github.com/weydoo/air-quality-clustering"><img width="49%" src="./covers/air-quality-clustering.png" alt="Air Quality Clustering" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/weydoo/simpledb-python"><img width="49%" src="./covers/simpledb-python.png" alt="SimpleDB in Python" /></a>
+<a href="https://github.com/weydoo/motion-estimation"><img width="49%" src="./covers/motion-estimation.png" alt="Motion Estimation" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/weydoo/visual-analytics"><img width="49%" src="./covers/visual-analytics.png" alt="Steam Games Visual Analytics" /></a>
+<a href="https://github.com/weydoo/physics-simulation"><img width="49%" src="./covers/physics-simulation.png" alt="Physics Simulation" /></a>
+</p>
 </details>
-
-<br>
 
 ## Technical Expertise
 
